@@ -1,7 +1,5 @@
 # **Bienvenidos a MOISPC**
-Documentación importante:
-***
-
+## Documentación importante:
 
 * Organizacion : https://github.com/moispc/moispc2024
 
@@ -14,4 +12,10 @@ Documentación importante:
 * TEAM : @moispc/app-food_ispc
 
 * Demo del año 2024 : https://moispc.github.io/fullstack2023/
+
+## Esquema de branching 
+Se usara el mismo con el que venimos trabajando:
+1. Rama main
+2. Rama Develop
+3. Rama con nombre/ inicial de nombre / usuario de git y/o apellido
 
