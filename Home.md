@@ -19,3 +19,7 @@ Se usara el mismo con el que venimos trabajando:
 2. Rama Develop
 3. Rama con nombre/ inicial de nombre / usuario de git y/o apellido
 
+## Requerimientos No funcionales
+* Versión de Android 5 (API 21) 
+* Para correr la aplicación se usara una máquina virtual o dispositivo móvil.
+
