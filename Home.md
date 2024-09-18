@@ -1,4 +1,7 @@
 # **Bienvenidos a MOISPC**
+
+**Primer video Secuencia de pantallas diseñadas en Android Studio:** https://drive.google.com/file/d/11tr3PX3xgYvgFo9rgows3nV08MdclY_J/view
+
 ## Documentación importante:
 
 * Organizacion : https://github.com/moispc/moispc2024
