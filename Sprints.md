@@ -45,17 +45,7 @@ Video secuencia de pantallas: https://drive.google.com/file/d/11tr3PX3xgYvgFo9rg
 * Continuar con pruebas de accesibilidad.
 * Continuar con implementaciones y funcionalidades de las pantallas
 
-_**Observaciones:**_
 
-Durante el Sprint 1, algunas personas abandonaron el equipo y otras no participaron, lo que llevó a ajustes en la asignación de tareas y prioridades. Estos cambios serán considerados para los próximos sprints.
-
-Las personas que ya no forman parte del equipo son:
-* Gisele Lavisse
-* Carolina Ximena Valles
-
-Personas que no participaron del Sprint:
-* Guadalupe Ailen Padin Rojas
-* Cristian Ariel López 
 
 ***
 
