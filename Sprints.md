@@ -4,6 +4,8 @@
 
 # SPRINT 1 - Resumen de Actividades
 
+Video secuencia de pantallas: https://drive.google.com/file/d/11tr3PX3xgYvgFo9rgows3nV08MdclY_J/view
+
 **Objetivo del Sprint:**
 
 * Crear estructura basica del proyecto 
