@@ -14,28 +14,28 @@ Video secuencia de pantallas: https://drive.google.com/file/d/11tr3PX3xgYvgFo9rg
 
 **Tareas**
 
-- [ ] **Frontend**  
-   - [ ] Presentar las activities permitiendo la navegabilidad de la aplicación propuesta (sin funcionalidad).
-   - [ ] Incluir una pantalla para contacto.
-   - [ ] Revisar la navegabilidad y hacer un video breve (máximo 5 minutos) donde se observe el recorrido.
-   - [ ] Documentar las capturas de las Activities (diseño - print screen) en un ANEXO II del IEEE830.
+- **Frontend**  
+   - [x] Presentar las activities permitiendo la navegabilidad de la aplicación propuesta (sin funcionalidad).
+   - [x] Incluir una pantalla para contacto.
+   - [x] Revisar la navegabilidad y hacer un video breve (máximo 5 minutos) donde se observe el recorrido.
+   - [x] Documentar las capturas de las Activities (diseño - print screen) en un ANEXO II del IEEE830.
 
-- [ ] **Testeador de Software**  
-   - [ ] Planificar 2 casos de prueba por cada integrante para la app, de acuerdo a la plantilla de test case, basándose en los criterios de aceptación de las Historias de Usuarios.
-   - [ ] Registrar los test cases en una nueva página de la WIKI denominada "Testing" (decidir si usar el mismo archivo md o enlazar un Google Docs o Sheet).
+-  **Testeador de Software**  
+   - [x] Planificar 2 casos de prueba por cada integrante para la app, de acuerdo a la plantilla de test case, basándose en los criterios de aceptación de las Historias de Usuarios.
+   - [x] Registrar los test cases en una nueva página de la WIKI denominada "Testing" (decidir si usar el mismo archivo md o enlazar un Google Docs o Sheet).
 
-- [ ] **Ciberseguridad**  
-   - [ ] Diseñar un plan de seguridad detallando las políticas a implementar, fundamentando ante qué vulnerabilidades y ataques se previene con cada política.
-   - [ ] Diseñar la autenticación con Auth0 o JWT, fundamentando la elección.
-   - [ ] Publicar ambos puntos en la wiki.
+- **Ciberseguridad**  
+   - [x] Diseñar un plan de seguridad detallando las políticas a implementar, fundamentando ante qué vulnerabilidades y ataques se previene con cada política.
+   - [x] Diseñar la autenticación con Auth0 o JWT, fundamentando la elección.
+   - [x] Publicar ambos puntos en la wiki.
 
-- [ ] **Gestión de Proyecto**  
-   - [ ] Realizar el merge a la rama main. La rama “MAIN” o “MASTER” debe mantener versiones estables (listas para producción) al cierre del Sprint.
-   - [ ] Respetar el sistema de branching: main, develop y release. (Opcional: definir ramas por desarrollador o funcionalidad).
-   - [ ] Mantener actualizado el documento IEEE830.
-   - [ ] Registrar las ceremonias del sprint con herramientas apropiadas en la WIKI.
-   - [ ] Crear milestones, issues y actualizar el kanban (P. Backlog, ToDo, In Progress, Testing (QA), Done).
-   - [ ] Crear/Actualizar la WIKI para reflejar los avances individuales y de equipo.
+-  **Gestión de Proyecto**  
+   - [x] Realizar el merge a la rama main. La rama “MAIN” o “MASTER” debe mantener versiones estables (listas para producción) al cierre del Sprint.
+   - [x] Respetar el sistema de branching: main, develop y release. (Opcional: definir ramas por desarrollador o funcionalidad).
+   - [x] Mantener actualizado el documento IEEE830.
+   - [x] Registrar las ceremonias del sprint con herramientas apropiadas en la WIKI.
+   - [x] Crear milestones, issues y actualizar el kanban (P. Backlog, ToDo, In Progress, Testing (QA), Done).
+   - [x] Crear/Actualizar la WIKI para reflejar los avances individuales y de equipo.
 
 
 **Pendientes:**
