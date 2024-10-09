@@ -16,6 +16,8 @@ https://drive.google.com/file/d/11tr3PX3xgYvgFo9rgows3nV08MdclY_J/view
 
 * Planilla Historias de usuario:  https://lc.cx/yts_Sj
 
+* Planilla ceremonias scrum: https://acesse.one/5Jg5Q
+
 * TEAM : @moispc/app-food_ispc
 
 * Demo del año 2024 : https://moispc.github.io/fullstack2023/
