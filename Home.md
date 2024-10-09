@@ -12,6 +12,8 @@ https://drive.google.com/file/d/11tr3PX3xgYvgFo9rgows3nV08MdclY_J/view
 
 * Documento IEEE830:  https://lc.cx/tSc-uj
 
+* Documento Semana Tic | Ferias Tecnologías 2024 - 2025: https://l1nk.dev/SW48m
+
 * Planilla Historias de usuario:  https://lc.cx/yts_Sj
 
 * TEAM : @moispc/app-food_ispc
