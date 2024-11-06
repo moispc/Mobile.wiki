@@ -14,6 +14,14 @@ https://docs.google.com/spreadsheets/d/1IgE7OTSp5ltrjPzj6ygV_R-lefP_NII2ZW_7slSo
 Link al documento: https://docs.google.com/spreadsheets/d/1VSTPEpyVw86mZRefRLN3Uh93Azy2Ka7bPPxbKruTN84/edit?usp=sharing
 
 
+SE PRESENTA NUEVO VIDEO DE CIBERSEGURIDAD SOLICITADO EN LA SPRINT REVIEW
+
+**VIDEO EXPLICACION POLITICAS IMPLEMENTADAS:**
+
+
+Link: https://drive.google.com/file/d/1KmDBZbZwU9RK6ImnRkDI2FR41vqAYfWQ/view?usp=sharing
+
+
 
 
 
